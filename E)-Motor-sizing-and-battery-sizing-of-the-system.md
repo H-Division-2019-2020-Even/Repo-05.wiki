@@ -1,0 +1,1 @@
+# Motor sizing and battery sizing of the system
