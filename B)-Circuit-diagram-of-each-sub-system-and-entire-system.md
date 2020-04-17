@@ -1,1 +1,1 @@
-# B) Circuit diagram of each sub-system and entire system
+# Circuit diagram of each sub-system and entire system
