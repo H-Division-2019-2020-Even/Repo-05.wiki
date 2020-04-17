@@ -1,2 +1,2 @@
-# D) BOM of the system
+#  BOM of the system
 ### _Bill of materials_
