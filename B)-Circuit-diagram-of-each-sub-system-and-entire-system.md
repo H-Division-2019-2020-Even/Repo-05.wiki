@@ -8,4 +8,5 @@
 ![Sub-system 3](https://github.com/H-Division-2019-2020-Even/Repo-05/blob/master/c0742ced-c1b9-4dec-9053-661a41abfde1.jpg?raw=true)
 
 ## Entire system _circuit diagram_
+![Entire system circuit](https://github.com/H-Division-2019-2020-Even/Repo-05/blob/master/2020-04-17%20(3).png?raw=true)
 
