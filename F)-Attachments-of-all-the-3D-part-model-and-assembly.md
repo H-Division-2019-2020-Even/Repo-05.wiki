@@ -5,7 +5,7 @@
 ### Sub-system 2
 [Sub system 2](https://github.com/H-Division-2019-2020-Even/Repo-05/blob/master/Sub%20system%202%20Assembly.iam)
 ### Sub system 3
-[Sub-system 3](https://github.com/H-Division-2019-2020-Even/Repo-05/blob/master/Sub%20system%203%20assembly.iam)
+[Sub-system 3](https://github.com/H-Division-2019-2020-Even/Repo-05/blob/master/Sub%20sytem%203%20(2).iam)
 
 ## Full assembly of the system
   
